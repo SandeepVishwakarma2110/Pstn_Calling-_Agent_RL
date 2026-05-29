@@ -1,0 +1,7 @@
+node_modules/
+dist/
+logs/
+.env
+Dockerfile
+.dockerignore
+service-account.json
